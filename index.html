@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A dark, Apple-inspired personal homepage for a creative designer."
+    />
+    <title>owen | Creative Designer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-elevate>
+      <a class="brand" href="#top" aria-label="回到顶部">owen</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#about">关于我</a>
+        <a href="#work">作品</a>
+        <a href="#capabilities">Craft</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-full">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Creative AI Designer / Visual Storyteller</p>
+          <h1>欢迎来到<br />我的主页</h1>
+          <p class="hero-subtitle">
+            I shape quiet, precise, and memorable digital stories for brands,
+            products, and people.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#work">查看作品</a>
+            <a class="button button-secondary" href="#contact">联系方式</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-stage art-gallery">
+            <figure class="art-card art-main">
+              <img src="assets/portrait_640_N.webp" alt="" />
+            </figure>
+            <figure class="art-card art-secondary">
+              <img src="assets/landscape_640_N.webp" alt="" />
+            </figure>
+            <figure class="art-card art-tertiary">
+              <img src="assets/still_life_640_N.webp" alt="" />
+            </figure>
+            <div class="art-rail">
+              <button class="art-thumb is-active" type="button" data-art-src="assets/portrait_640_N.webp" aria-label="展示人物插画">
+                <img src="assets/portrait_640_N.webp" alt="" />
+              </button>
+              <button class="art-thumb" type="button" data-art-src="assets/landscape_640_N.webp" aria-label="展示风景插画">
+                <img src="assets/landscape_640_N.webp" alt="" />
+              </button>
+              <button class="art-thumb" type="button" data-art-src="assets/still_life_640_N.webp" aria-label="展示静物插画">
+                <img src="assets/still_life_640_N.webp" alt="" />
+              </button>
+              <button class="art-thumb" type="button" data-art-src="assets/tree_640_N.webp" aria-label="展示植物插画">
+                <img src="assets/tree_640_N.webp" alt="" />
+              </button>
+              <button class="art-thumb" type="button" data-art-src="assets/house_640_N.webp" aria-label="展示房屋插画">
+                <img src="assets/house_640_N.webp" alt="" />
+              </button>
+              <button class="art-thumb" type="button" data-art-src="assets/hot_cup_of_coffee_640_N.webp" aria-label="展示咖啡插画">
+                <img src="assets/hot_cup_of_coffee_640_N.webp" alt="" />
+              </button>
+              <button class="art-thumb" type="button" data-art-src="assets/street_scene_640_N.webp" aria-label="展示街景插画">
+                <img src="assets/street_scene_640_N.webp" alt="" />
+              </button>
+              <button class="art-thumb" type="button" data-art-src="assets/animal_640_N.webp" aria-label="展示动物插画">
+                <img src="assets/animal_640_N.webp" alt="" />
+              </button>
+            </div>
+            <div class="gallery-label">
+              <span>Visual Gallery</span>
+              <strong>8 pieces</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" id="about">
+        <div class="intro-copy reveal">
+          <p class="section-kicker">About</p>
+          <h2>我用色彩、人物和场景记录灵感，让每一次创作都成为一次温柔而鲜明的表达</h2>
+        </div>
+        <p class="intro-text reveal">
+          专注于 AI 视觉设计与生成式内容创作，擅长将技术、审美与叙事结合，构建具有电影感与未来感的视觉表达。
+          熟悉 Midjourney、Stable Diffusion、Runway、ComfyUI 等 AI 工具，主流 AI agent、Claude Code、Codex、
+          主流 LLMs、GPT、Gemini、Claude Opus，涉及 AI 视频、品牌视觉、概念设计与数字内容开发。
+          持续探索生成式 AI 在视觉艺术与交互设计中的应用与可能性。
+        </p>
+      </section>
+
+      <section class="work-section" id="work">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker">Selected Work</p>
+            <h2>精选作品</h2>
+          </div>
+        </div>
+
+        <div class="work-carousel">
+          <button class="work-arrow work-arrow-prev" type="button" data-work-prev aria-label="上一组作品">‹</button>
+          <div class="work-grid" data-work-track>
+            <article class="work-card reveal" onclick="window.location.href='work-detail.html'">
+              <div class="work-media work-photo-cover" data-random-cover aria-hidden="true">
+                <img src="picture/1/portrait_640_N%20(1).webp" alt="" />
+              </div>
+              <div class="work-content">
+                <p>Illustration Series / 2026</p>
+                <h3>风格化人物和场景</h3>
+                <span>用鲜明色彩、植物元素和生活片段，构建有记忆点的插画叙事。</span>
+              </div>
+            </article>
+
+            <article class="work-card reveal" onclick="window.location.href='work-detail-2.html'">
+              <div class="work-media work-photo-cover" data-random-cover="2" aria-hidden="true">
+                <img src="picture/2/portrait_640_N.webp" alt="" />
+              </div>
+              <div class="work-content">
+                <p>Digital Experience / 2025</p>
+                <h3>数字产品体验</h3>
+                <span>为复杂内容建立清晰的信息层级和更顺滑的浏览节奏。</span>
+              </div>
+            </article>
+
+            <article class="work-card reveal" onclick="window.location.href='work-detail-3.html'">
+              <div class="work-media work-photo-cover" data-random-cover="3" aria-hidden="true">
+                <img src="picture/3/portrait_640_N.webp" alt="" />
+              </div>
+              <div class="work-content">
+                <p>Art Direction / 2025</p>
+                <h3>创意视觉方向</h3>
+                <span>用光影、版式和叙事感，为项目建立第一眼的记忆点。</span>
+              </div>
+            </article>
+
+            <article class="work-card reveal" onclick="window.location.href='work-detail-4.html'">
+              <div class="work-media work-photo-cover" data-random-cover="4" aria-hidden="true">
+                <img src="picture/4/portrait_640_N.webp" alt="" />
+              </div>
+              <div class="work-content">
+                <p>AI Visual / 2026</p>
+                <h3>生成式视觉实验</h3>
+                <span>结合 AI 工具与审美判断，探索更具电影感的视觉表达。</span>
+              </div>
+            </article>
+
+            <article class="work-card reveal" onclick="window.location.href='work-detail-5.html'">
+              <div class="work-media work-photo-cover" data-random-cover="5" aria-hidden="true">
+                <img src="picture/5/portrait_640_N.webp" alt="" />
+              </div>
+              <div class="work-content">
+                <p>Concept Design / 2025</p>
+                <h3>未来场景概念</h3>
+                <span>围绕空间、人物和情绪，建立具有叙事张力的概念画面。</span>
+              </div>
+            </article>
+
+            <article class="work-card reveal" onclick="window.location.href='work-detail-6.html'">
+              <div class="work-media work-photo-cover" data-random-cover="6" aria-hidden="true">
+                <img src="picture/6/portrait_640_N%20(1).webp" alt="" />
+              </div>
+              <div class="work-content">
+                <p>Motion Direction / 2025</p>
+                <h3>动态内容设计</h3>
+                <span>将静态视觉延展为视频节奏，服务品牌、社交与数字内容。</span>
+              </div>
+            </article>
+          </div>
+          <button class="work-arrow work-arrow-next" type="button" data-work-next aria-label="下一组作品">›</button>
+        </div>
+      </section>
+
+      <section class="capabilities" id="capabilities" data-motion-section>
+        <div class="capability-stage" data-motion-stage>
+          <div class="section-heading capability-heading">
+            <div>
+              <p class="section-kicker">Craft</p>
+              <h2>精选视频</h2>
+            </div>
+          </div>
+
+          <div class="capability-content">
+            <p class="section-kicker capability-meta" data-motion-lead>
+              Image / Video / Campaign Preview
+            </p>
+
+            <div class="motion-pill-stack" aria-label="Motion labels">
+              <span class="motion-pill motion-pill-aqua" data-motion-pill>
+                <span>AI Visual Story</span>
+              </span>
+              <span class="motion-pill motion-pill-coral" data-motion-pill>
+                <span>Motion Showcase</span>
+              </span>
+            </div>
+
+            <p class="capability-description" data-motion-copy>
+              用轻量的文字节奏托住主视觉，让图片或视频先被看见，再用克制的信息补足作品方向。
+            </p>
+
+            <div class="capability-detail-row" data-motion-copy>
+              <span>Featured media</span>
+              <span>16:9 preview</span>
+            </div>
+          </div>
+
+          <figure class="video-showcase" data-video-showcase data-feature-media>
+            <div class="video-frame">
+              <video
+                data-video-slot
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster=""
+                aria-label="Motion work video placeholder"
+              ></video>
+              <div class="video-placeholder" data-video-placeholder>
+                <p>Media placeholder</p>
+                <strong>Replace with image or video</strong>
+              </div>
+            </div>
+            <figcaption class="video-caption">
+              <span>Motion Direction</span>
+              <span>Ready for reel video</span>
+            </figcaption>
+          </figure>
+
+          <div class="video-rail" data-video-rail>
+            <div class="video-rail-topline" aria-hidden="true">
+              <span>01</span>
+              <span>06</span>
+            </div>
+            <div class="video-rail-viewport" data-video-rail-viewport>
+              <div class="video-rail-track" data-video-rail-track>
+                <article class="video-rail-card" data-video-card>
+                  <div class="rail-video-frame">
+                    <video
+                      data-rail-video
+                      muted
+                      loop
+                      playsinline
+                      preload="metadata"
+                      poster=""
+                      aria-label="Video slot 01"
+                    ></video>
+                    <div class="rail-video-placeholder">
+                      <span>Video 01</span>
+                      <strong>Brand Film</strong>
+                    </div>
+                  </div>
+                </article>
+                <article class="video-rail-card" data-video-card>
+                  <div class="rail-video-frame">
+                    <video
+                      data-rail-video
+                      muted
+                      loop
+                      playsinline
+                      preload="metadata"
+                      poster=""
+                      aria-label="Video slot 02"
+                    ></video>
+                    <div class="rail-video-placeholder">
+                      <span>Video 02</span>
+                      <strong>Product Cut</strong>
+                    </div>
+                  </div>
+                </article>
+                <article class="video-rail-card" data-video-card>
+                  <div class="rail-video-frame">
+                    <video
+                      data-rail-video
+                      muted
+                      loop
+                      playsinline
+                      preload="metadata"
+                      poster=""
+                      aria-label="Video slot 03"
+                    ></video>
+                    <div class="rail-video-placeholder">
+                      <span>Video 03</span>
+                      <strong>Social Reel</strong>
+                    </div>
+                  </div>
+                </article>
+                <article class="video-rail-card" data-video-card>
+                  <div class="rail-video-frame">
+                    <video
+                      data-rail-video
+                      muted
+                      loop
+                      playsinline
+                      preload="metadata"
+                      poster=""
+                      aria-label="Video slot 04"
+                    ></video>
+                    <div class="rail-video-placeholder">
+                      <span>Video 04</span>
+                      <strong>Motion Test</strong>
+                    </div>
+                  </div>
+                </article>
+                <article class="video-rail-card" data-video-card>
+                  <div class="rail-video-frame">
+                    <video
+                      data-rail-video
+                      muted
+                      loop
+                      playsinline
+                      preload="metadata"
+                      poster=""
+                      aria-label="Video slot 05"
+                    ></video>
+                    <div class="rail-video-placeholder">
+                      <span>Video 05</span>
+                      <strong>Campaign</strong>
+                    </div>
+                  </div>
+                </article>
+                <article class="video-rail-card" data-video-card>
+                  <div class="rail-video-frame">
+                    <video
+                      data-rail-video
+                      muted
+                      loop
+                      playsinline
+                      preload="metadata"
+                      poster=""
+                      aria-label="Video slot 06"
+                    ></video>
+                    <div class="rail-video-placeholder">
+                      <span>Video 06</span>
+                      <strong>Final Frame</strong>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-inner reveal">
+          <p class="section-kicker">Contact</p>
+          <h2>让我们一起把下一个想法做得更好看，也更清楚。</h2>
+          <p>
+            Available for selected collaborations, portfolio reviews, and
+            visual direction projects.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:hello@example.com">hello@example.com</a>
+            <a href="https://www.behance.net/" target="_blank" rel="noreferrer">Behance</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 owen</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
